@@ -1,0 +1,15 @@
+.dark {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  background: #1e1e1e;
+  color: white;
+}
+
+.light {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  background: #d4f7dc;
+  color: black;
+}
